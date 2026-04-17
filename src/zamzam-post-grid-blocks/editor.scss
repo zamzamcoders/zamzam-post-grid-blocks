@@ -1,0 +1,782 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.selected-posts {
+    margin-top: 10px;
+}
+.selected-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f1f1f1;
+    padding: 6px 8px;
+    margin-bottom: 6px;
+    border-radius: 4px;
+}
+.selected-item button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #cc0000;
+    font-size: 14px;
+}
+
+.zapgb-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.zapgb-column {
+  flex: 0 0 auto;
+}
+
+.zapgb-lg-12 { width: 100%; }
+
+.zapgb-lg-6 { 
+  width: calc(50% - (var(--col-gap, 0px) * 1 / 2)); 
+}
+
+.zapgb-lg-4 { 
+  width: calc(33.3333% - (var(--col-gap, 0px) * 2 / 3)); 
+}
+
+.zapgb-lg-3 { 
+  width: calc(25% - (var(--col-gap, 0px) * 3 / 4)); 
+}
+
+.zapgb-styled-pagination a {
+    text-decoration: none !important;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single {
+  padding: 0;
+  box-shadow: none;
+  margin-bottom: 40px;
+  border-radius: 3px;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box {
+  display: flex;
+  align-items: flex-start;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box .post-img {
+  margin-right: 40px;
+  max-width: 40%;
+  width: 100%;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box .post-img a {
+  display: block;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box .post-img a img {
+  border-radius: 10px;
+  width: auto;
+  height: auto;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box .lower-content {
+  width: 100%;
+}
+.zapgb_blog_list_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .category {
+  display: none;
+}
+.zapgb_blog_list_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .title-post {
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 40px;
+  margin-bottom: 25px;
+}
+.zapgb_blog_list_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .content-text {
+  color: #919191;
+  font-size: 17px;
+  line-height: 30px;
+  margin-bottom: 0;
+}
+.zapgb_blog_list_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .read-more-link
+  a {
+  background: #000;
+  color: #fff;
+  display: inline-flex;
+  padding: 10px 15px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 3px;
+  margin-top: 20px;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single {
+  padding: 0;
+  margin-bottom: 30px;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single .inner-box {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single .inner-box .post-img {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single .inner-box .post-img a {
+  display: block;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single .inner-box .post-img a img {
+  border-radius: 4px;
+  width: auto;
+  height: auto;
+}
+.zapgb_blog_grid_post .zapgb-blog-post-single .inner-box .lower-content {
+  width: 100%;
+}
+.zapgb_blog_grid_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .category {
+  display: none;
+}
+.zapgb_blog_grid_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .title-post {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 30px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 2px dashed #ddd;
+}
+.zapgb_blog_grid_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .content-text {
+  color: #919191;
+  font-size: 17px;
+  line-height: 30px;
+  margin-bottom: 0;
+}
+.zapgb_blog_grid_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .read-more-link
+  a {
+  background: 0 0;
+  color: #000;
+  display: inline-flex;
+  padding: 0;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 3px;
+  margin-top: 20px;
+  text-decoration: underline;
+}
+.zapgb-blog-post-single a {
+  transition: all linear 0.3s;
+}
+.zapgb-blog-post-single .inner-box .lower-content ul {
+  padding-left: 0;
+}
+.zapgb-blog-post-single .inner-box .lower-content ul li {
+  display: inline-block;
+}
+.zapgb-blog-post-single .inner-box .lower-content ul li .post-date {
+  position: relative;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-right: 20px;
+  border-right: 1px solid #d5d5d5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.zapgb-blog-post-single .inner-box .lower-content ul li .post-date span {
+  font-size: 14px;
+  font-weight: 400;
+  color: #777;
+}
+.zapgb-blog-post-single .inner-box .lower-content ul li .post-date::after {
+  position: absolute;
+  font-family: "Font Awesome 5 Free";
+  font-weight: 400;
+  content: "\f073";
+  color: #042144;
+  font-size: 14px;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+.zapgb-blog-post-single .inner-box .lower-content ul li .post-author span {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: italic;
+  color: #777;
+}
+.zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  ul
+  li
+  .post-author
+  span
+  span {
+  font-weight: 700;
+  font-style: normal;
+  color: #16bae1;
+  padding-left: 3px;
+}
+.zapgb-blog-post
+  .zapgb-row
+  .zapgb-lg-12:last-child
+  .zapgb-blog-post-single {
+  border-bottom: 0 !important;
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+.zapgb_blog_list_post
+  .zapgb-blog-post-single
+  .inner-box
+  .lower-content
+  .title-post
+  a {
+  color: #000;
+}
+@media (max-width: 1200px) {
+  .zapgb-blog-post-single .inner-box .lower-content ul li .post-date span {
+    font-size: 12px;
+  }
+  .zapgb-blog-post-single .inner-box .lower-content ul li .post-author span {
+    font-size: 12px;
+  }
+}
+@media (max-width: 767px) {
+  .zapgb_blog_list_post .zapgb-blog-post-single .inner-box {
+    display: block;
+  }
+  .zapgb_blog_list_post .zapgb-blog-post-single .inner-box .post-img {
+    max-width: inherit;
+  }
+}
+
+
+.styled-pagination .page-numbers {
+    position: relative;
+    display: inline-block;
+    float: none;
+    margin-right: 6px;
+}
+
+.styled-pagination .page-numbers:last-child {
+    margin-right: 0;
+}
+
+.styled-pagination .page-numbers.prev {
+    transform: rotate(-180deg);
+}
+
+.styled-pagination .page-numbers span:before {
+    position: relative;
+    top: 5px;
+    font-size: 25px;
+}
+
+.styled-pagination .page-numbers.left {
+    position: relative;
+    top: 0px;
+}
+
+.styled-pagination .page-numbers span.right {
+    position: relative;
+    top: 0px;
+}
+
+.styled-pagination li a {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 55px;
+    border-radius: 0%;
+    background: #eff7f8;
+    border: 1px solid #eff7f8;
+    color: #191825;
+    font-size: 18px;
+    line-height: 53px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    transition: all 500ms ease;
+    font-family: var(--thm-font);
+    z-index: 1;
+}
+
+.styled-pagination .page-numbers {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 55px;
+    border-radius: 0%;
+    background: #eff7f8;
+    border: 1px solid #eff7f8;
+    color: #191825;
+    font-size: 18px;
+    line-height: 53px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    transition: all 500ms ease;
+    font-family: var(--thm-font);
+    z-index: 1;
+}
+
+.styled-pagination .page-numbers:hover,
+.styled-pagination .page-numbers.current {
+    color: #ffffff;
+    border-color: #20bad1;
+    background: #20bad1;
+}
+
+.styled-pagination .page-numbers.prev,
+.styled-pagination .page-numbers.next {
+    color: #20bad1;
+    transition: all 200ms linear;
+    transition-delay: 0.1s;
+    width: 70px;
+    text-transform: capitalize;
+}
+
+.styled-pagination .page-numbers.prev:hover,
+.styled-pagination .page-numbers.next:hover {
+    color: #ffffff;
+}
+
+.blog-list-divider.zapgb-blog-post-single {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 30px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.hug-padding-left .zapgb-blog-post-single.blog-list-divider:last-child {
+    border-bottom: 0px solid #ddd;
+    border-width: 0px;
+    border: unset!important;
+}
+
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box.large-container {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box.large-container .post-img {
+    margin-right: 0;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box.large-container .post-img {
+    max-width: 100%;
+}
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box.large-container .post-img img {
+    width: 100%;
+    border-radius: 0;
+}
+
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box.large-container .lower-content {
+    width: 100%;
+    background: #fff;
+    padding: 20px 40px;
+    margin-top: -6px;
+}
+
+.zapgb-blog-post-single .inner-box.large-container .lower-content ul {
+    padding-left: 0;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+.zapgb-blog-post-single .inner-box.large-container .lower-content .category {
+    display: block!important;
+}
+
+.zapgb-blog-post-single .inner-box.large-container .post-img {
+    position: relative;
+    width: 100%!important;
+}
+
+.zapgb-blog-post-single .inner-box.large-container .post-img span.category {
+    position: absolute;
+    bottom: 6px;
+    right: 50px;
+    background: #8FB569;
+    padding: 3px 25px;
+}
+.zapgb-blog-post-single .inner-box.large-container .post-img span.category a {
+    color: #fff!important;
+    text-transform: uppercase;
+}
+
+.zapgb-blog-large-small .zapgb-row .left-container {
+    width: 50%;
+}
+
+.zapgb-blog-large-small .zapgb-row .right-container {
+    width: 50%;
+}
+
+.zapgb_blog_list_post .zapgb-blog-post-single .inner-box .post-img {
+    max-width: 40%;
+    width: 40%;
+}
+
+/* Load More Button Styling */
+
+.zapgb-pagination-wrapper {
+  display: flex; 
+}
+
+.zapgb-categories-wrap {
+    margin: 15px 0;
+}
+
+.zapgb-categories-wrap .single-category {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.zapgb-categories-wrap .single-category a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 14px;
+    background-color: #f2f4f7;   /* change color if needed */
+    color: #333;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 20px;        /* pill shape */
+    text-decoration: none;
+    line-height: 1;
+    transition: all 0.25s ease;
+}
+
+/* Hover effect */
+.zapgb-categories-wrap .single-category a:hover {
+    background-color: #2271b1;  /* WP blue */
+    color: #fff;
+}
+
+.zapgb-blog-post-single .content-text {
+  margin-bottom: 15px;
+}
+
+.zapgb-blog-post-single .post-img img {
+    width: 100%;
+}
+
+.zapgb-blog-post-single .inner-box {
+  margin-bottom: 20px;
+}
+
+.zapgb-load-more-btn {
+    background-color: #222; 
+    color: #fff;
+    padding: 7px 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+
+.zapgb-load-more-btn:hover {
+    background-color: #555;
+    transform: translateY(-2px);
+}
+
+/* Pagination Icons Styling */
+.zapgb-styled-pagination .page-numbers {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.zapgb-styled-pagination .page-numbers.current {
+    background-color: #222;
+    color: #fff;
+    border-color: #222;
+}
+
+.zapgb-styled-pagination .page-numbers:hover:not(.current) {
+    background-color: #f5f5f5;
+    border-color: #222;
+}
+
+.zapgb-styled-pagination .dashicons {
+    font-size: 20px;
+}
+
+.zapgb-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch; 
+}
+
+.zapgb-column {
+    box-sizing: border-box; 
+    flex-shrink: 0;
+}
+
+.zapgb-styled-pagination {
+    margin-top: 35px;
+    display: flex;
+    gap: 8px;
+}
+
+/*include exclude categories*/
+
+.zapgb-tab-container {
+    margin-bottom: 16px;
+}
+
+.zapgb-tab-container > label {
+    display: block;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #757575;
+    margin-bottom: 6px;
+}
+
+
+.zapgb-inspect-tabs {
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fff;
+}
+
+
+.zapgb-inspect-tabs .components-tab-panel__tabs {
+    display: flex;
+    border-bottom: 1px solid #e0e0e0;
+    background: #f6f7f7;
+}
+
+.zapgb-inspect-tabs .components-tab-panel__tabs-item {
+    flex: 1;
+    padding: 8px 10px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: #50575e;
+}
+
+
+.zapgb-inspect-tabs .components-tab-panel__tabs-item.is-active {
+    background: #ffffff;
+    color: #1d2327;
+    border-bottom: 2px solid #2271b1;
+}
+
+.zapgb-inspect-tabs .components-tab-panel__tabs-item:hover {
+    background: #ffffff;
+}
+
+
+.zapgb-inspect-tabs .components-tab-panel__tab-content {
+    padding: 10px;
+}
+
+.zapgb-tab-container .react-select__control {
+    min-height: 36px;
+    border-color: #c3c4c7;
+}
+
+.zapgb-tab-container .react-select__control--is-focused {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.zapgb-tab-container .react-select__multi-value {
+    background: #e7f3ff;
+}
+
+.zapgb-tab-container .react-select__multi-value__label {
+    color: #1d2327;
+    font-size: 12px;
+}
+
+
+/*accordion css*/
+
+/* ===============================
+   Accordion Wrapper
+================================ */
+.post-grid-pro-accordion {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-bottom: 12px;
+    background: #fff;
+    overflow: hidden;
+}
+
+/* ===============================
+   Accordion Header
+================================ */
+.post-grid-accordion-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+    cursor: pointer;
+    background: #f6f7f7;
+    transition: background 0.2s ease;
+}
+
+.post-grid-accordion-header:hover {
+    background: #f0f0f1;
+}
+
+.post-grid-accordion-header .label-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+
+/* Icon */
+.post-grid-accordion-header .accordion-icon {
+    font-size: 16px;
+    color: #757575;
+    transition: transform 0.25s ease;
+}
+
+/* Open state */
+.post-grid-pro-accordion.is-open
+.post-grid-accordion-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.post-grid-pro-accordion.is-open
+.accordion-icon {
+    transform: rotate(180deg);
+}
+
+/* ===============================
+   Accordion Content Box
+================================ */
+.post-grid-accordion-box {
+    padding: 12px;
+    background: #ffffff;
+}
+
+/* ===============================
+   Tabs
+================================ */
+.post-grid-tab-panel .components-tab-panel__tabs {
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.post-grid-tab-panel .components-tab-panel__tabs-item {
+    font-size: 12px;
+    padding: 6px 10px;
+}
+
+.post-grid-tab-panel .components-tab-panel__tabs-item.is-active {
+    border-bottom: 2px solid #2271b1;
+    font-weight: 600;
+}
+
+/* ===============================
+   Inner Content Area
+================================ */
+.post-grid-inner-content {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+/* ===============================
+   Style Controls Wrapper
+================================ */
+.post-grid-style-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.post-grid-style-controls p {
+    margin: 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #50575e;
+}
+
+/* ===============================
+   Color Palette spacing fix
+================================ */
+.components-color-palette {
+    padding: 4px 0;
+}
+
+/* ===============================
+   Range / Toggle spacing
+================================ */
+.components-base-control {
+    margin-bottom: 6px;
+}
+
+
+.post-grid-accordion-box {
+    animation: pgFade 0.2s ease-in-out;
+}
+
+.zapgb-load-more-wrap {
+    display: none;
+}
+
+.zapgb-dynamic-grid.loaded .zapgb-load-more-wrap {
+    display: block;
+}
+
+@keyframes pgFade {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

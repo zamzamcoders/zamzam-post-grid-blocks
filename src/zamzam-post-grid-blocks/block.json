@@ -1,0 +1,130 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "zamzam-post-grid-blocks/zamzam-post-grid-blocks",
+	"version": "1.0.0",
+	"title": "Zamzam Post Grid Blocks",
+	"category": "zamzam-post-grid-blocks",
+	"icon": "smiley",
+	"description": "post grid  block",
+	"example": {},
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"source": { "type": "string", "default": "post" },
+		"authors": { "type": "array", "default": [] },
+		"includeCategories": { "type": "array", "default": [] },
+		"includeTags": { "type": "array", "default": [] },
+		"includePosts": { "type": "array", "default": [] },
+		"excludePosts": { "type": "array", "default": [] },
+		"postsPerPage": { "type": "number", "default": 6 },
+		"offset": { "type": "number", "default": 0 },
+		"orderBy": { "type": "string", "default": "date" },
+		"order": { "type": "string", "default": "DESC" },
+		"excludeCurrent": { "type": "boolean", "default": false },
+		"disableSticky": { "type": "boolean", "default": false },
+		"excludePassword": { "type": "boolean", "default": true },
+		"columns": { "type": "number", "default": 3 },
+		"columnGap": { "type": "number", "default": 10 },
+		"showThumbnail": { "type": "boolean", "default": true },
+		"thumbnailHeight": { "type": "number", "default": 250 },
+		"thumbnailSize": { "type": "string", "default": "medium" },
+		"showFallback": { "type": "boolean", "default": true },
+		"showTitle": { "type": "boolean", "default": true },
+		"titleTag": { "type": "string", "default": "h3" },
+		"titleWords": { "type": "number", "default": 10 },
+		"showExcerpt": { "type": "boolean", "default": true },
+		"excerptWords": { "type": "number", "default": 20 },
+		"excerptIndicator": { "type": "string", "default": "..." },
+		"showReadMore": { "type": "boolean", "default": true },
+		"showMeta": { "type": "boolean", "default": true },
+		"readMoreText": {
+			"type": "string",
+			"default": "Read More"
+		},
+		"pagination": { "type": "boolean", "default": true },
+		"paginationAlignment": { "type": "string", "default": "center" },
+		"paginationType": { "type": "string", "default": "numeric" },
+		"excludeCategories": {
+			"type": "array",
+			"default": []
+		},
+		"excludeTags": {
+			"type": "array",
+			"default": []
+		},
+		"layout": {
+            "type": "string",
+            "default": "grid"
+        },
+        "layoutStyle": {
+            "type": "string",
+            "default": "style-1"
+        },
+		"showCategory": { "type": "boolean", "default": true },
+		"categoryCount": { "type": "number", "default": 1 },
+		"categoryColor": { "type": "string", "default": "#007cba" },
+		"categoryFontSize": { 
+			"type": "number", 
+			"default": "12px" 
+		},
+		"titleColor": {
+			"type": "string",
+			"default": "#000000"
+		},
+		"titleFontSize": {
+			"type": "number",
+			"default": 18
+		},
+		"thumbBorderRadius": {
+			"type": "number",
+			"default": 0
+		},
+		"excerptColor": {
+			"type": "string",
+			"default": "#555555"
+		},
+		"excerptFontSize": {
+			"type": "number",
+			"default": 14
+		},
+		"metaColor": {
+			"type": "string",
+			"default": "#777777"
+		},
+		"btnColor": {
+			"type": "string",
+			"default": "#ffffff"
+		},
+		"btnBgColor": {
+			"type": "string",
+			"default": "#007cba"
+		},
+		"attributes": {
+			"titleTypography": {
+				"type": "object",
+				"default": {
+					"family": "default",
+					"fontFamily": "",
+					"fontSize": {
+						"desktop": "",
+						"tablet": "",
+						"mobile": ""
+					},
+					"fontWeight": "",
+					"lineHeight": "",
+					"letterSpacing": "",
+					"textTransform": "",
+					"textDecoration": ""
+				}
+			}
+		}
+	},
+	"textdomain": "zamzam-post-grid-blocks",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"viewScript": "file:./view.js",
+	"render": "file:./render.php"
+}

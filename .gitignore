@@ -1,0 +1,60 @@
+# ===============================
+# Node / Build files
+# ===============================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Webpack / Vite / Build cache
+dist/
+build/
+.cache/
+.parcel-cache/
+.vite/
+.eslintcache
+
+# ===============================
+# WordPress block build output
+# (যদি build auto-generate হয়)
+# ===============================
+# Uncomment করো যদি build folder Git এ না রাখতে চাও
+# build/
+
+# ===============================
+# OS / Editor junk
+# ===============================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+
+# ===============================
+# IDE / Editor
+# ===============================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ===============================
+# Env files
+# ===============================
+.env
+.env.local
+.env.*.local
+
+# ===============================
+# PHPUnit / Composer (optional)
+# ===============================
+vendor/
+composer.lock
+
+# ===============================
+# WordPress junk
+# ===============================
+wp-config.php
